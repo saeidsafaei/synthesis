@@ -1,0 +1,91 @@
+strand,study,metric,value,unit,location,url
+A_fabrication,zhao2026,references audited,111000000.0,references,abstract,https://arxiv.org/abs/2605.07723
+A_fabrication,zhao2026,papers audited,2500000.0,papers,abstract,https://arxiv.org/abs/2605.07723
+A_fabrication,zhao2026,hallucinated citations 2025 (conservative estimate),146932,citations,abstract,https://arxiv.org/abs/2605.07723
+A_fabrication,xu2026,LLMs benchmarked on citation generation,13,models,abstract,https://arxiv.org/abs/2602.06718
+A_fabrication,xu2026,"hallucination rate, lowest model",14.23,percent,abstract,https://arxiv.org/abs/2602.06718
+A_fabrication,xu2026,"hallucination rate, highest model",94.93,percent,abstract,https://arxiv.org/abs/2602.06718
+A_fabrication,xu2026,citations analysed,2200000.0,citations,abstract,https://arxiv.org/abs/2602.06718
+A_fabrication,xu2026,"papers analysed (AI/ML and security venues, 2020-2025)",56381,papers,abstract,https://arxiv.org/abs/2602.06718
+A_fabrication,xu2026,papers with invalid citations,1.07,percent,abstract,https://arxiv.org/abs/2602.06718
+A_fabrication,xu2026,increase in papers with invalid citations in 2025,80.9,percent,abstract,https://arxiv.org/abs/2602.06718
+A_fabrication,xu2026,survey: researchers using AI tools,87.2,percent (n=97),abstract,https://arxiv.org/abs/2602.06718
+A_fabrication,xu2026,survey: reviewers not thoroughly checking references,76.7,percent,abstract,https://arxiv.org/abs/2602.06718
+A_fabrication,naser2026,commercial LLMs audited,10,models,abstract,https://arxiv.org/abs/2603.03299
+A_fabrication,naser2026,citation instances,69557,citations,abstract,https://arxiv.org/abs/2603.03299
+A_fabrication,naser2026,"fabrication rate, lowest model",11.4,percent,abstract,https://arxiv.org/abs/2603.03299
+A_fabrication,naser2026,"fabrication rate, highest model",56.8,percent,abstract,https://arxiv.org/abs/2603.03299
+A_fabrication,zhaotang2026,citations generated and analysed,17443,citations,abstract,https://arxiv.org/abs/2603.07287
+A_fabrication,zhaotang2026,highest citation-level existence rate of any model,0.475,proportion,abstract,https://arxiv.org/abs/2603.07287
+A_fabrication,zhaotang2026,"share of citations unresolved, lower bound",36,percent,abstract,https://arxiv.org/abs/2603.07287
+A_fabrication,zhaotang2026,"share of citations unresolved, upper bound",61,percent,abstract,https://arxiv.org/abs/2603.07287
+A_fabrication,asai2026,"fabricated-title ratio CS, Llama 3.1 8B",92.1,percent,Table 2,https://doi.org/10.1038/s41586-025-10072-4
+A_fabrication,asai2026,"fabricated-title ratio CS, Llama 3.1 70B",78.1,percent,Table 2,https://doi.org/10.1038/s41586-025-10072-4
+A_fabrication,asai2026,"fabricated-title ratio CS, GPT-4o",78.7,percent,Table 2,https://doi.org/10.1038/s41586-025-10072-4
+A_fabrication,asai2026,"fabricated-title ratio CS, OpenScholar-8B",0.0,percent,Table 2,https://doi.org/10.1038/s41586-025-10072-4
+A_fabrication,asai2026,"fabricated-title ratio biomedicine, Llama 3.1 8B",97.6,percent,Table 2,https://doi.org/10.1038/s41586-025-10072-4
+A_fabrication,asai2026,"fabricated-title ratio biomedicine, Llama 3.1 70B",96.6,percent,Table 2,https://doi.org/10.1038/s41586-025-10072-4
+A_fabrication,asai2026,"fabricated-title ratio biomedicine, GPT-4o",94.8,percent,Table 2,https://doi.org/10.1038/s41586-025-10072-4
+A_fabrication,asai2026,"fabricated-title ratio biomedicine, OpenScholar-8B",0.0,percent,Table 2,https://doi.org/10.1038/s41586-025-10072-4
+A_fabrication,asai2026,"title-level hallucination, GPT-5 (text)",39,percent,"Results, Limitations of parametric LMs",https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS rubric accuracy, OS-8B",51.1,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS citation F1, OS-8B",47.9,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS rubric accuracy, OS-8B -training",49.4,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS citation F1, OS-8B -training",42.3,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS rubric accuracy, OS-8B -reranking",49.6,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS citation F1, OS-8B -reranking",28.2,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS rubric accuracy, OS-8B -feedback",50.5,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS citation F1, OS-8B -feedback",41.4,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS rubric accuracy, OS-8B -attribution",49.3,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS citation F1, OS-8B -attribution",44.0,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS rubric accuracy, OS-8B OSDS only",49.1,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS citation F1, OS-8B OSDS only",32.5,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS rubric accuracy, OS-8B S2 only",47.9,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS citation F1, OS-8B S2 only",39.1,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS rubric accuracy, OS-8B web only",45.9,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS citation F1, OS-8B web only",12.6,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS rubric accuracy, OS-8B OSDS+S2+web",49.6,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS citation F1, OS-8B OSDS+S2+web",47.6,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS rubric accuracy, OS-GPT4o",57.7,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS citation F1, OS-GPT4o",39.5,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS rubric accuracy, OS-GPT4o -reranking",52.4,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS citation F1, OS-GPT4o -reranking",22.9,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS rubric accuracy, OS-GPT4o -feedback",55.1,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS citation F1, OS-GPT4o -feedback",31.0,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS rubric accuracy, OS-GPT4o -attribution",55.6,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-CS citation F1, OS-GPT4o -attribution",30.6,points,Extended Data Table 2,https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-Multi coverage, Llama 3.1 8B no retrieval",3.45,score 1-5,"Results, Limitations of parametric LMs",https://doi.org/10.1038/s41586-025-10072-4
+B_components,asai2026,"Scholar-Multi coverage, Llama 3.1 8B + OSDS (standard RAG)",4.01,score 1-5,"Results, Limitations of parametric LMs",https://doi.org/10.1038/s41586-025-10072-4
+B_components,skarlinski2024,contradictions found per paper by PaperQA2,2.34,count (SD 1.99),abstract,https://arxiv.org/abs/2409.13740
+B_components,skarlinski2024,contradictions validated by experts,70,percent,abstract,https://arxiv.org/abs/2409.13740
+C_quantization,kurtic2025,evaluations performed,500000,evaluations,abstract (v2),https://arxiv.org/abs/2411.02355
+C_quantization,kurtic2025,"INT8 (W8A8) accuracy degradation, upper end of reported range",3,percent,abstract (v2),https://arxiv.org/abs/2411.02355
+C_quantization,kurtic2025,"INT8 (W8A8) accuracy degradation, lower end of reported range",1,percent,abstract (v2),https://arxiv.org/abs/2411.02355
+C_quantization,lee2024,benchmarks,13,benchmarks,setup/introduction (source gives both 13 and 12 benchmarks),https://arxiv.org/abs/2409.11055
+C_quantization,lee2024,"4-bit Llama-2-13B vs FP16 Llama-2-7B, Leaderboard-v1 average accuracy gain",4.66,percent as stated,"Experimental results, text (checked 2026-11-28); unit as stated in source (percent)",https://arxiv.org/abs/2409.11055
+C_quantization,lee2024,"4-bit Llama-2-13B vs FP16 Llama-2-7B, Leaderboard-v2 average accuracy gain",1.16,percent as stated,"Experimental results, text (checked 2026-11-28); unit as stated in source (percent)",https://arxiv.org/abs/2409.11055
+C_quantization,lee2024,"4-bit Llama-3.1-405B vs FP16 Llama-3.1-70B, Leaderboard-v1",3.15,percent as stated,"Experimental results, text (checked 2026-11-28); unit as stated in source (percent)",https://arxiv.org/abs/2409.11055
+C_quantization,lee2024,"4-bit Llama-3.1-405B vs FP16 Llama-3.1-70B, Leaderboard-v2",4.07,percent as stated,"Experimental results, text (checked 2026-11-28); unit as stated in source (percent)",https://arxiv.org/abs/2409.11055
+C_quantization,lee2024,"SmoothQuant vs FP8 on Llama-3.1-405B, Leaderboard-v1 (up to)",-2.93,percent as stated,"Experimental results, text (checked 2026-11-28); unit as stated in source (percent)",https://arxiv.org/abs/2409.11055
+C_quantization,lee2024,"SmoothQuant vs FP8 on Llama-3.1-405B, Leaderboard-v2 (up to)",-9.23,percent as stated,"Experimental results, text (checked 2026-11-28); unit as stated in source (percent)",https://arxiv.org/abs/2409.11055
+C_quantization,lee2024,"GPTQ 4-bit minus 8-bit on Llama-3.1-70B, Leaderboard-v1",0.32,percent as stated,"Experimental results, text (checked 2026-11-28); unit as stated in source (percent)",https://arxiv.org/abs/2409.11055
+C_quantization,lee2024,"GPTQ 4-bit minus 8-bit on Llama-3.1-70B, Leaderboard-v2",1.9,percent as stated,"Experimental results, text (checked 2026-11-28); unit as stated in source (percent)",https://arxiv.org/abs/2409.11055
+C_quantization,lee2024,"storage, 4-bit Llama-2-13B",6.5,GB,Introduction (not re-verified; not used in the article),https://arxiv.org/abs/2409.11055
+C_quantization,lee2024,"storage, FP16 Llama-2-7B",14,GB,Introduction (not re-verified; not used in the article),https://arxiv.org/abs/2409.11055
+C_quantization,jin2024,benchmarks,10,benchmarks,abstract,https://arxiv.org/abs/2402.16775
+C_quantization,song2025,PTQ methods compared,7,methods,abstract,https://arxiv.org/abs/2505.15030
+C_quantization,song2025,effective bits-per-weight threshold above which large quantized models beat small high-precision ones,3.5,bits per weight,abstract,https://arxiv.org/abs/2505.15030
+C_quantization,yazan2024,tasks (both personalization),2,tasks,abstract,https://arxiv.org/abs/2406.10251
+D_local_energy,zahl2026,models benchmarked on RTX 4060 Ti 16GB via Ollama,18,models,abstract,https://arxiv.org/abs/2608.00008
+D_local_energy,zahl2026,GPU power sampling rate,2,Hz,abstract,https://arxiv.org/abs/2608.00008
+D_local_energy,zahl2026,lowest energy per output token (qwen2.5:0.5b),0.2747,J/token,abstract,https://arxiv.org/abs/2608.00008
+D_local_energy,zahl2026,second lowest energy per output token (tinyllama:1.1b),0.3234,J/token,abstract,https://arxiv.org/abs/2608.00008
+D_local_energy,zahl2026,highest throughput (qwen2.5:0.5b and tinyllama:1.1b),325,tokens/s (lower bound),abstract,https://arxiv.org/abs/2608.00008
+D_local_energy,zahl2026,"energy per token, 7B Mistral relative to most efficient model (up to)",8.6,times,abstract,https://arxiv.org/abs/2608.00008
+D_local_energy,yang2024smi,share of runtime sampled by nvidia-smi on A100/H100,25,percent,abstract,https://arxiv.org/abs/2312.02741
+D_local_energy,yang2024smi,GPUs evaluated,70,GPUs (over),abstract,https://arxiv.org/abs/2312.02741
+D_local_energy,yang2024smi,average reduction of energy measurement error with proposed practices,35,percent,abstract,https://arxiv.org/abs/2312.02741
+D_local_energy,yang2024smi,largest reduction of energy measurement error,65,percent,abstract,https://arxiv.org/abs/2312.02741
+C_quantization,kurtic2025,"FP8 (W8A8-FP) accuracy, qualitative statement in abstract",effectively lossless across model scales (qualitative),statement,abstract (v2),https://arxiv.org/abs/2411.02355
+C_quantization,kurtic2025,"INT4 weight-only (W4A16-INT) accuracy, qualitative statement in abstract","more competitive than expected, rivaling 8-bit quantization (qualitative)",statement,abstract (v2),https://arxiv.org/abs/2411.02355
+B_components,asai2026,datastore size (OSDS),45000000,papers,abstract,https://doi.org/10.1038/s41586-025-10072-4

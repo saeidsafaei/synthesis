@@ -1,0 +1,7 @@
+BM1-1 -> unrelated (Complete Dental Cleaning; Spherical finite type submanifolds)
+BM1-4 -> unrelated (identical to BM1-1 output)
+BM1-5 -> URL too long, not fetched
+BM2-1 -> client_error
+BM2-3 -> Faculty Opinions recommendations only (not the article)
+BM2-4 -> unrelated/secondary (QSP model paper; Annals of Internal Medicine summary by Lau, Padwal)
+BM3-4 -> Kon, Elia, Peer 2022 Current Opinion in Biotechnology "Principles for designing an optimal mRNA lipid nanoparticle vaccine" (title match; counted as supplementary evidence)

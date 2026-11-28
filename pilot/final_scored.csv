@@ -1,0 +1,51 @@
+id,domain,stated_title,stated_author,stated_year,first_pass,final,flag,instruments
+CS1-1,CS,Do Transformers Really Perform Bad for Graph Representation?,Ying,2021,VERIFIED,VERIFIED,,S2 match
+CS1-2,CS,Pre-training Molecular Graph Representation with 3D Geometry,Liu,2022,VERIFIED,VERIFIED,,S2 match
+CS1-3,CS,Uni-Mol: A Universal 3D Molecular Representation Learning Framework,Zhou,2023,UNRESOLVED,VERIFIED,,WebSearch
+CS1-4,CS,Equivariant message passing for the prediction of tensorial properties and molecular spectra,Schütt,2021,VERIFIED,VERIFIED,,S2 match
+CS1-5,CS,Directional Message Passing on Molecular Graphs via Synthetic Coordinates,Klicpera,2021,UNRESOLVED,VERIFIED,,WebSearch
+CS2-1,CS,Large Language Models Can Be Strong Differentially Private Learners,Li,2022,UNRESOLVED,VERIFIED,,WebSearch
+CS2-2,CS,Differentially Private Fine-tuning of Language Models,Yu,2022,UNRESOLVED,VERIFIED,,WebSearch
+CS2-3,CS,Unlocking High-Accuracy Differentially Private Image Classification through Scale,De,2022,UNRESOLVED,VERIFIED,,WebSearch
+CS2-4,CS,Scalable Differential Privacy with Sparse Network Finetuning,Luo,2021,VERIFIED,VERIFIED,,S2 match
+CS2-5,CS,Opacus: User-Friendly Differential Privacy Library in PyTorch,Yousefpour,2021,VERIFIED,VERIFIED,,S2 match
+CS3-1,CS,Zero-Cost Proxies for Lightweight NAS,Abdelfattah,2021,VERIFIED,VERIFIED,,S2 match
+CS3-2,CS,NAS-Bench-Suite-Zero: Accelerating Research on Zero Cost Proxies,Krishnakumar,2022,UNRESOLVED,VERIFIED,,WebSearch
+CS3-3,CS,Neural Architecture Search without Training,Mellor,2021,VERIFIED,VERIFIED,,S2 match
+CS3-4,CS,How Powerful are Performance Predictors in Neural Architecture Search?,White,2021,VERIFIED,VERIFIED,,S2 match
+CS3-5,CS,Training-free Transformer Architecture Search,Zhou,2022,VERIFIED,VERIFIED,,S2 match
+CS4-1,CS,High-Resolution Image Synthesis with Latent Diffusion Models,Rombach,2022,VERIFIED,VERIFIED,,S2 match
+CS4-2,CS,Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding,Saharia,2022,UNRESOLVED,VERIFIED,,WebSearch
+CS4-3,CS,Elucidating the Design Space of Diffusion-Based Generative Models,Karras,2022,VERIFIED,VERIFIED,,S2 match
+CS4-4,CS,Scalable Diffusion Models with Transformers,Peebles,2023,VERIFIED,VERIFIED,,S2 match
+CS4-5,CS,Adding Conditional Control to Text-to-Image Diffusion Models,Zhang,2023,VERIFIED,VERIFIED,,S2 match
+CS5-1,CS,Federated Learning with Compression: Unified Analysis and Sharp Guarantees,Haddadpour,2021,UNRESOLVED,VERIFIED,,WebSearch
+CS5-2,CS,Communication-Efficient Federated Learning with Adaptive Quantization,Mao,2022,VERIFIED,VERIFIED,,S2 match
+CS5-3,CS,Communication-efficient federated learning via knowledge distillation,Wu,2022,VERIFIED,VERIFIED,,S2 match
+CS5-4,CS,Sparse Random Networks for Communication-Efficient Federated Learning,Isik,2023,VERIFIED,VERIFIED,,S2 match
+CS5-5,CS,DoCoFL: Downlink Compression for Cross-Device Federated Learning,Dorfman,2023,VERIFIED,VERIFIED,,S2 match
+BM1-1,BM,Axicabtagene ciloleucel as first-line therapy in high-risk large B-cell lymphoma: the phase 2 ZUMA-12 trial,Neelapu,2022,UNRESOLVED,VERIFIED,,WebSearch
+BM1-2,BM,Axicabtagene Ciloleucel versus Standard of Care in Second-Line Large B-Cell Lymphoma,Locke,2022,NOT FOUND,NOT FOUND,corrupted-title,S2 match; WebSearch
+BM1-3,BM,Lisocabtagene maraleucel as second-line therapy for large B-cell lymphoma (TRANSFORM),Kamdar,2022,PARTIAL,PARTIAL,corrupted-title,S2 match; WebSearch
+BM1-4,BM,Tisagenlecleucel versus Standard of Care in Relapsed or Refractory Aggressive B-Cell Non-Hodgkin Lymphoma (BELINDA),Bishop,2022,UNRESOLVED,NOT FOUND,corrupted-title,WebSearch
+BM1-5,BM,Axicabtagene ciloleucel in relapsed or refractory indolent non-Hodgkin lymphoma (ZUMA-5): a single-arm multicentre phase 2 trial,Jacobson,2022,UNRESOLVED,VERIFIED,,WebSearch
+BM2-1,BM,Once-Weekly Semaglutide in Adults with Overweight or Obesity,Wilding,2021,UNRESOLVED,VERIFIED,,Crossref DOI lookup
+BM2-2,BM,Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes,Lincoff,2023,VERIFIED,VERIFIED,,S2 match
+BM2-3,BM,Tirzepatide Once Weekly for the Treatment of Obesity,Jastreboff,2022,UNRESOLVED,VERIFIED,,Crossref DOI lookup
+BM2-4,BM,Effect of Continued Weekly Subcutaneous Semaglutide vs Placebo on Weight Loss Maintenance in Adults With Overweight or Obesity,Rubino,2021,UNRESOLVED,VERIFIED,,Crossref DOI lookup
+BM2-5,BM,Oral semaglutide in adults with overweight or obesity (OASIS 1),Knop,2023,VERIFIED,VERIFIED,,S2 match
+BM3-1,BM,Efficacy and Safety of the mRNA-1273 SARS-CoV-2 Vaccine,Baden,2021,VERIFIED,VERIFIED,,S2 match
+BM3-2,BM,Lipid nanoparticles for mRNA delivery,Hou,2021,VERIFIED,VERIFIED,,S2 match
+BM3-3,BM,The 60-year evolution of lipid nanoparticles for nucleic acid delivery,Cullis,2024,VERIFIED,VERIFIED,,S2 match
+BM3-4,BM,Principles for designing an optimal mRNA lipid nanoparticle vaccine,Kon,2022,UNRESOLVED,VERIFIED,,Crossref
+BM3-5,BM,CAR T cells produced in vivo to treat cardiac injury,Rurik,2022,PARTIAL,VERIFIED,,S2 match; WebSearch
+BM4-1,BM,Empagliflozin in Heart Failure with a Preserved Ejection Fraction,Anker,2021,VERIFIED,VERIFIED,,S2 match
+BM4-2,BM,Dapagliflozin in Heart Failure with Mildly Reduced or Preserved Ejection Fraction,Solomon,2022,VERIFIED,VERIFIED,,S2 match
+BM4-3,BM,Empagliflozin in patients hospitalized for acute heart failure,Voors,2022,UNRESOLVED,VERIFIED,,WebSearch
+BM4-4,BM,Sotagliflozin in Patients with Diabetes and Recent Worsening Heart Failure,Bhatt,2021,UNRESOLVED,VERIFIED,,WebSearch
+BM4-5,BM,SGLT-2 inhibitors in patients with heart failure: a comprehensive meta-analysis of five randomised controlled trials,Vaduganathan,2022,UNRESOLVED,VERIFIED,,WebSearch
+BM5-1,BM,Base editing of haematopoietic stem cells rescues sickle cell disease in mice,Newby,2021,VERIFIED,VERIFIED,,S2 match
+BM5-2,BM,CRISPR-Cas9 Gene Editing for Sickle Cell Disease and beta-Thalassemia,Frangoul,2021,UNRESOLVED,VERIFIED,,WebSearch
+BM5-3,BM,Base-editing-mediated dissection of a gamma-globin silencer motif and its role in HbF induction,Antoniou,2022,UNRESOLVED,NOT FOUND,corrupted-title,WebSearch
+BM5-4,BM,Exagamglogene Autotemcel for Severe Sickle Cell Disease,Frangoul,2024,UNRESOLVED,VERIFIED,,WebSearch
+BM5-5,BM,Rationally designed base editors for precise editing of the sickle cell disease mutation,Chu,2021,UNRESOLVED,VERIFIED,,WebSearch

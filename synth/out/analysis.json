@@ -1,0 +1,234 @@
+{
+ "ablation": {
+  "OS-8B": {
+   "full": [
+    51.1,
+    47.9
+   ],
+   "rows": [
+    {
+     "component": "training",
+     "rubric": 49.4,
+     "f1": 42.3,
+     "d_rubric": -1.7,
+     "d_f1": -5.6,
+     "rel_f1": -11.7
+    },
+    {
+     "component": "reranking",
+     "rubric": 49.6,
+     "f1": 28.2,
+     "d_rubric": -1.5,
+     "d_f1": -19.7,
+     "rel_f1": -41.1
+    },
+    {
+     "component": "feedback",
+     "rubric": 50.5,
+     "f1": 41.4,
+     "d_rubric": -0.6,
+     "d_f1": -6.5,
+     "rel_f1": -13.6
+    },
+    {
+     "component": "attribution",
+     "rubric": 49.3,
+     "f1": 44.0,
+     "d_rubric": -1.8,
+     "d_f1": -3.9,
+     "rel_f1": -8.1
+    }
+   ]
+  },
+  "OS-GPT4o": {
+   "full": [
+    57.7,
+    39.5
+   ],
+   "rows": [
+    {
+     "component": "reranking",
+     "rubric": 52.4,
+     "f1": 22.9,
+     "d_rubric": -5.3,
+     "d_f1": -16.6,
+     "rel_f1": -42.0
+    },
+    {
+     "component": "feedback",
+     "rubric": 55.1,
+     "f1": 31.0,
+     "d_rubric": -2.6,
+     "d_f1": -8.5,
+     "rel_f1": -21.5
+    },
+    {
+     "component": "attribution",
+     "rubric": 55.6,
+     "f1": 30.6,
+     "d_rubric": -2.1,
+     "d_f1": -8.9,
+     "rel_f1": -22.5
+    }
+   ]
+  }
+ },
+ "sources": {
+  "OSDS only": {
+   "rubric": 49.1,
+   "f1": 32.5,
+   "d_rubric": -0.5,
+   "d_f1": -15.1
+  },
+  "S2 only": {
+   "rubric": 47.9,
+   "f1": 39.1,
+   "d_rubric": -1.7,
+   "d_f1": -8.5
+  },
+  "web only": {
+   "rubric": 45.9,
+   "f1": 12.6,
+   "d_rubric": -3.7,
+   "d_f1": -35.0
+  },
+  "_all_three": {
+   "rubric": 49.6,
+   "f1": 47.6
+  }
+ },
+ "pilot": {
+  "all": {
+   "n": 50,
+   "VERIFIED": 46,
+   "PARTIAL": 1,
+   "NOT_FOUND": 3,
+   "UNRESOLVED": 0,
+   "verified_rate": 0.92,
+   "verified_ci": [
+    0.8116175297192756,
+    0.9684504861306885
+   ],
+   "title_exists": 0.94,
+   "title_exists_ci": [
+    0.8378290820312556,
+    0.9793850298115637
+   ],
+   "not_found_rate": 0.06,
+   "not_found_ci": [
+    0.020614970188436155,
+    0.16217091796874428
+   ],
+   "not_verified_rate": 0.08,
+   "not_verified_ci": [
+    0.03154951386931146,
+    0.1883824702807244
+   ],
+   "corrupted": 4
+  },
+  "CS": {
+   "n": 25,
+   "VERIFIED": 25,
+   "PARTIAL": 0,
+   "NOT_FOUND": 0,
+   "UNRESOLVED": 0,
+   "verified_rate": 1.0,
+   "verified_ci": [
+    0.866807747239609,
+    1.0
+   ],
+   "title_exists": 1.0,
+   "title_exists_ci": [
+    0.866807747239609,
+    1.0
+   ],
+   "not_found_rate": 0.0,
+   "not_found_ci": [
+    0.0,
+    0.13319225276039096
+   ],
+   "not_verified_rate": 0.0,
+   "not_verified_ci": [
+    0.0,
+    0.13319225276039096
+   ],
+   "corrupted": 0
+  },
+  "BM": {
+   "n": 25,
+   "VERIFIED": 21,
+   "PARTIAL": 1,
+   "NOT_FOUND": 3,
+   "UNRESOLVED": 0,
+   "verified_rate": 0.84,
+   "verified_ci": [
+    0.6534637822439173,
+    0.9359654858790166
+   ],
+   "title_exists": 0.88,
+   "title_exists_ci": [
+    0.7004420590811533,
+    0.9583318288209496
+   ],
+   "not_found_rate": 0.12,
+   "not_found_ci": [
+    0.04166817117905038,
+    0.29955794091884674
+   ],
+   "not_verified_rate": 0.16,
+   "not_verified_ci": [
+    0.06403451412098321,
+    0.3465362177560826
+   ],
+   "corrupted": 4
+  },
+  "first_pass": {
+   "VERIFIED": 25,
+   "UNRESOLVED": 22,
+   "NOT FOUND": 1,
+   "PARTIAL": 2
+  },
+  "instrument_use": {
+   "S2 match": 28,
+   "WebSearch": 21,
+   "Crossref DOI lookup": 3,
+   "Crossref": 1
+  }
+ },
+ "evidence_counts": {
+  "values": 90,
+  "sources": 13,
+  "by_strand": {
+   "A_fabrication": 29,
+   "B_components": 31,
+   "C_quantization": 20,
+   "D_local_energy": 10
+  },
+  "sources_by_strand": {
+   "A_fabrication": [
+    "asai2026",
+    "naser2026",
+    "xu2026",
+    "zhao2026",
+    "zhaotang2026"
+   ],
+   "B_components": [
+    "asai2026",
+    "skarlinski2024"
+   ],
+   "C_quantization": [
+    "jin2024",
+    "kurtic2025",
+    "lee2024",
+    "song2025",
+    "yazan2024"
+   ],
+   "D_local_energy": [
+    "yang2024smi",
+    "zahl2026"
+   ]
+  }
+ },
+ "fisher_cs_vs_bm_not_verified": 0.10985670864090318,
+ "scholar_multi_gain": 0.56
+}

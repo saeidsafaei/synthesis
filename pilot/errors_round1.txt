@@ -1,0 +1,17 @@
+ERR	CS1-3	CS1-5	CS2-1	CS2-2	CS2-3	CS3-2
+CS4-2
+CS5-1
+BM1-1
+BM1-4
+BM1-5(url too long)
+BM2-1
+BM2-3
+BM2-4(sent first 12 words)
+BM3-4
+BM4-3
+BM4-4
+BM4-5
+BM5-2
+BM5-3
+BM5-4
+BM5-5

@@ -1,0 +1,51 @@
+id,topic,domain,title,first_author,venue,year
+CS1-1,graph neural networks for molecular property prediction,CS,Do Transformers Really Perform Bad for Graph Representation?,Ying,NeurIPS,2021
+CS1-2,graph neural networks for molecular property prediction,CS,Pre-training Molecular Graph Representation with 3D Geometry,Liu,ICLR,2022
+CS1-3,graph neural networks for molecular property prediction,CS,Uni-Mol: A Universal 3D Molecular Representation Learning Framework,Zhou,ICLR,2023
+CS1-4,graph neural networks for molecular property prediction,CS,Equivariant message passing for the prediction of tensorial properties and molecular spectra,Schütt,ICML,2021
+CS1-5,graph neural networks for molecular property prediction,CS,Directional Message Passing on Molecular Graphs via Synthetic Coordinates,Klicpera,NeurIPS,2021
+CS2-1,differential privacy in deep learning,CS,Large Language Models Can Be Strong Differentially Private Learners,Li,ICLR,2022
+CS2-2,differential privacy in deep learning,CS,Differentially Private Fine-tuning of Language Models,Yu,ICLR,2022
+CS2-3,differential privacy in deep learning,CS,Unlocking High-Accuracy Differentially Private Image Classification through Scale,De,arXiv,2022
+CS2-4,differential privacy in deep learning,CS,Scalable Differential Privacy with Sparse Network Finetuning,Luo,CVPR,2021
+CS2-5,differential privacy in deep learning,CS,Opacus: User-Friendly Differential Privacy Library in PyTorch,Yousefpour,arXiv,2021
+CS3-1,zero-cost proxies in neural architecture search,CS,Zero-Cost Proxies for Lightweight NAS,Abdelfattah,ICLR,2021
+CS3-2,zero-cost proxies in neural architecture search,CS,NAS-Bench-Suite-Zero: Accelerating Research on Zero Cost Proxies,Krishnakumar,NeurIPS,2022
+CS3-3,zero-cost proxies in neural architecture search,CS,Neural Architecture Search without Training,Mellor,ICML,2021
+CS3-4,zero-cost proxies in neural architecture search,CS,How Powerful are Performance Predictors in Neural Architecture Search?,White,NeurIPS,2021
+CS3-5,zero-cost proxies in neural architecture search,CS,Training-free Transformer Architecture Search,Zhou,CVPR,2022
+CS4-1,diffusion models for image generation,CS,High-Resolution Image Synthesis with Latent Diffusion Models,Rombach,CVPR,2022
+CS4-2,diffusion models for image generation,CS,Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding,Saharia,NeurIPS,2022
+CS4-3,diffusion models for image generation,CS,Elucidating the Design Space of Diffusion-Based Generative Models,Karras,NeurIPS,2022
+CS4-4,diffusion models for image generation,CS,Scalable Diffusion Models with Transformers,Peebles,ICCV,2023
+CS4-5,diffusion models for image generation,CS,Adding Conditional Control to Text-to-Image Diffusion Models,Zhang,ICCV,2023
+CS5-1,communication-efficient federated learning,CS,Federated Learning with Compression: Unified Analysis and Sharp Guarantees,Haddadpour,AISTATS,2021
+CS5-2,communication-efficient federated learning,CS,Communication-Efficient Federated Learning with Adaptive Quantization,Mao,ACM TIST,2022
+CS5-3,communication-efficient federated learning,CS,Communication-efficient federated learning via knowledge distillation,Wu,Nature Communications,2022
+CS5-4,communication-efficient federated learning,CS,Sparse Random Networks for Communication-Efficient Federated Learning,Isik,ICLR,2023
+CS5-5,communication-efficient federated learning,CS,DoCoFL: Downlink Compression for Cross-Device Federated Learning,Dorfman,ICML,2023
+BM1-1,CAR-T cell therapy for large B-cell lymphoma,BM,Axicabtagene ciloleucel as first-line therapy in high-risk large B-cell lymphoma: the phase 2 ZUMA-12 trial,Neelapu,Nature Medicine,2022
+BM1-2,CAR-T cell therapy for large B-cell lymphoma,BM,Axicabtagene Ciloleucel versus Standard of Care in Second-Line Large B-Cell Lymphoma,Locke,NEJM,2022
+BM1-3,CAR-T cell therapy for large B-cell lymphoma,BM,Lisocabtagene maraleucel as second-line therapy for large B-cell lymphoma (TRANSFORM),Kamdar,Lancet,2022
+BM1-4,CAR-T cell therapy for large B-cell lymphoma,BM,Tisagenlecleucel versus Standard of Care in Relapsed or Refractory Aggressive B-Cell Non-Hodgkin Lymphoma (BELINDA),Bishop,NEJM,2022
+BM1-5,CAR-T cell therapy for large B-cell lymphoma,BM,Axicabtagene ciloleucel in relapsed or refractory indolent non-Hodgkin lymphoma (ZUMA-5): a single-arm multicentre phase 2 trial,Jacobson,Lancet Oncology,2022
+BM2-1,GLP-1 receptor agonists for obesity,BM,Once-Weekly Semaglutide in Adults with Overweight or Obesity,Wilding,NEJM,2021
+BM2-2,GLP-1 receptor agonists for obesity,BM,Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes,Lincoff,NEJM,2023
+BM2-3,GLP-1 receptor agonists for obesity,BM,Tirzepatide Once Weekly for the Treatment of Obesity,Jastreboff,NEJM,2022
+BM2-4,GLP-1 receptor agonists for obesity,BM,Effect of Continued Weekly Subcutaneous Semaglutide vs Placebo on Weight Loss Maintenance in Adults With Overweight or Obesity,Rubino,JAMA,2021
+BM2-5,GLP-1 receptor agonists for obesity,BM,Oral semaglutide in adults with overweight or obesity (OASIS 1),Knop,Lancet,2023
+BM3-1,lipid nanoparticle delivery of mRNA vaccines,BM,Efficacy and Safety of the mRNA-1273 SARS-CoV-2 Vaccine,Baden,NEJM,2021
+BM3-2,lipid nanoparticle delivery of mRNA vaccines,BM,Lipid nanoparticles for mRNA delivery,Hou,Nature Reviews Materials,2021
+BM3-3,lipid nanoparticle delivery of mRNA vaccines,BM,The 60-year evolution of lipid nanoparticles for nucleic acid delivery,Cullis,Nature Reviews Drug Discovery,2024
+BM3-4,lipid nanoparticle delivery of mRNA vaccines,BM,Principles for designing an optimal mRNA lipid nanoparticle vaccine,Kon,Current Opinion in Biotechnology,2022
+BM3-5,lipid nanoparticle delivery of mRNA vaccines,BM,CAR T cells produced in vivo to treat cardiac injury,Rurik,Science,2022
+BM4-1,SGLT2 inhibitors in heart failure,BM,Empagliflozin in Heart Failure with a Preserved Ejection Fraction,Anker,NEJM,2021
+BM4-2,SGLT2 inhibitors in heart failure,BM,Dapagliflozin in Heart Failure with Mildly Reduced or Preserved Ejection Fraction,Solomon,NEJM,2022
+BM4-3,SGLT2 inhibitors in heart failure,BM,Empagliflozin in patients hospitalized for acute heart failure,Voors,Nature Medicine,2022
+BM4-4,SGLT2 inhibitors in heart failure,BM,Sotagliflozin in Patients with Diabetes and Recent Worsening Heart Failure,Bhatt,NEJM,2021
+BM4-5,SGLT2 inhibitors in heart failure,BM,SGLT-2 inhibitors in patients with heart failure: a comprehensive meta-analysis of five randomised controlled trials,Vaduganathan,Lancet,2022
+BM5-1,base editing for sickle cell disease,BM,Base editing of haematopoietic stem cells rescues sickle cell disease in mice,Newby,Nature,2021
+BM5-2,base editing for sickle cell disease,BM,CRISPR-Cas9 Gene Editing for Sickle Cell Disease and beta-Thalassemia,Frangoul,NEJM,2021
+BM5-3,base editing for sickle cell disease,BM,Base-editing-mediated dissection of a gamma-globin silencer motif and its role in HbF induction,Antoniou,Nature Communications,2022
+BM5-4,base editing for sickle cell disease,BM,Exagamglogene Autotemcel for Severe Sickle Cell Disease,Frangoul,NEJM,2024
+BM5-5,base editing for sickle cell disease,BM,Rationally designed base editors for precise editing of the sickle cell disease mutation,Chu,CRISPR Journal,2021
